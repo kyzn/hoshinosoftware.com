@@ -1,0 +1,13 @@
+#!/bin/sh
+# Regenerate agent/search metadata when docs/ is staged; stop the commit if that changed anything.
+git diff --cached --quiet -- docs && exit 0
+before=$(git diff -- docs | shasum)
+python3 -I tools/agentmeta.py docs >/dev/null || { echo "pre-commit: tools/agentmeta.py failed"; exit 1; }
+after=$(git diff -- docs | shasum)
+if [ "$before" != "$after" ]; then
+  echo "pre-commit: tools/agentmeta.py updated page metadata / sitemap.xml / llms.txt."
+  echo "Review with 'git diff docs', then 'git add' and commit again."
+  git diff --stat -- docs
+  exit 1
+fi
+exit 0

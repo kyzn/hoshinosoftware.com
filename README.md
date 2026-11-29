@@ -26,7 +26,10 @@ Each app lives at `docs/<app>/`, with one folder per language (`en/`, `tr/`, `ja
 (description from the intro paragraph, canonical, hreflang, JSON-LD) and regenerates
 `sitemap.xml`, `robots.txt` and `llms.txt`. Never hand-edit those three files or that block.
 
-- **Run it before every commit that touches `docs/`:** `python3 tools/agentmeta.py docs`.
+- **Runs automatically:** the pre-commit hook in `tools/hooks/` runs it whenever a commit touches
+  `docs/`. If it changed anything, the commit stops; review with `git diff docs`, `git add`, commit
+  again. On a fresh clone, turn the hook on with `git config core.hooksPath tools/hooks`.
+  Skip once with `git commit --no-verify`.
 - **New app:** add its card to the homepage catalog (`docs/index.html`) first. The script only
   knows apps listed there, and takes the platform (iOS / watchOS / macOS) from the card's section.
 - **New language:** just add the `docs/<app>/<lang>/` folder; hreflang and sitemap pick it up.
