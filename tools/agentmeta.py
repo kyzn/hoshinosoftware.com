@@ -35,6 +35,9 @@ def describe(p):
     return out
 
 def lastmod(path):
+    # Uncommitted edits ship with the next push, so they count as today.
+    dirty = subprocess.run(["git", "status", "--porcelain", "--", str(path)], cwd=DOCS, capture_output=True, text=True)
+    if dirty.stdout.strip(): return __import__("datetime").date.today().isoformat()
     r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(path)], cwd=DOCS, capture_output=True, text=True)
     return r.stdout.strip() or None
 
