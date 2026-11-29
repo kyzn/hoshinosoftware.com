@@ -22,7 +22,26 @@ Each app lives at `docs/<app>/`, with one folder per language (`en/`, `tr/`, `ja
 
 ## Agent / search metadata
 
-After adding or editing an app page, run `python3 tools/agentmeta.py docs`. It rewrites the
-`<!-- agent-meta -->` block in each page's `<head>` (description from the intro paragraph,
-canonical, hreflang, JSON-LD) and regenerates `sitemap.xml`, `robots.txt` and `llms.txt`.
-A new app only shows up once it's in the homepage catalog.
+`tools/agentmeta.py docs` rewrites the `<!-- agent-meta -->` block in each app page's `<head>`
+(description from the intro paragraph, canonical, hreflang, JSON-LD) and regenerates
+`sitemap.xml`, `robots.txt` and `llms.txt`. Never hand-edit those three files or that block.
+
+- **Run it before every commit that touches `docs/`:** `python3 tools/agentmeta.py docs`.
+- **New app:** add its card to the homepage catalog (`docs/index.html`) first. The script only
+  knows apps listed there, and takes the platform (iOS / watchOS / macOS) from the card's section.
+- **New language:** just add the `docs/<app>/<lang>/` folder; hreflang and sitemap pick it up.
+- **Descriptions** come from the first `<p>` in `.product-heading`, so keep that paragraph a good
+  plain summary.
+- **Homepage icons** keep `alt=""` on purpose (the name sits next to them). Bing Webmaster flags it
+  as "alt attribute missing"; ignore that one.
+
+## Search engine accounts
+
+- **Bing Webmaster Tools** (also covers Yahoo, DuckDuckGo, Ecosia): verified by
+  `docs/BingSiteAuth.xml`. Keep that file online, or verification lapses.
+- **Google Search Console** (also covers Yahoo! JAPAN): Domain property, verified by the
+  `google-site-verification` TXT record at Namecheap. Keep it, and keep the SPF TXT record next to it.
+- Sitemap `https://hoshinosoftware.com/sitemap.xml` is submitted to both; they re-fetch it
+  themselves, no resubmitting.
+- After a big change, URL Inspection → test the live URL → Request indexing speeds things up.
+  The default view shows the last crawled copy, not the live page.
