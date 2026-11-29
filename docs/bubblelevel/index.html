@@ -4,8 +4,15 @@
 <meta charset="UTF-8">
 <title>Bubble Level Watch Special</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=./en/">
-<link rel="canonical" href="./en/">
+<script>
+// Keep #support / #legal anchors; #support-ja style anchors pick the language.
+var match = window.location.hash.match(/^#(support|legal)-(en|ja|tr)$/);
+window.location.replace(match
+  ? '/bubblelevel/' + match[2] + '/#' + match[1]
+  : '/bubblelevel/en/' + window.location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=./en/"></noscript>
+<link rel="canonical" href="https://hoshinosoftware.com/bubblelevel/en/">
 <link rel="stylesheet" href="../style.css?v=20260909">
 </head>
 <body>

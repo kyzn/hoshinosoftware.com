@@ -1,0 +1,26 @@
+# Hoshino Software & Security
+
+> Small, focused apps for iPhone, iPad, Apple Watch and Mac.
+
+Each app has a page per language at /<app>/<lang>/ with features, support and legal sections.
+
+## Smartphone
+
+- [Membership Navi](https://hoshinosoftware.com/membershipnavi/en/): Your membership and loyalty cards, together.
+- [Barcode QR Reader](https://hoshinosoftware.com/codereader/en/): Scan barcodes and QR codes with ease.
+- [HH:MM:SS](https://hoshinosoftware.com/hhmmss/): Keep time down to the second.
+- [Müşahit Sayacı](https://hoshinosoftware.com/musahitsayaci/en/): A counting tool for election observers.
+- [Ahem Ahem](https://hoshinosoftware.com/ahemahem/en/): A snarky nudge when you scroll too long.
+- [Fold Angle](https://hoshinosoftware.com/foldangle/en/): Turn a folding phone's hinge into a protractor.
+
+## Smartwatch
+
+- [Bubble Level Watch Special](https://hoshinosoftware.com/bubblelevel/en/): A spirit level, right on your wrist.
+- [Metronome Watch Special](https://hoshinosoftware.com/metronome/en/): Find your rhythm with sound and haptics.
+- [Doremi Teacher: Ear Training](https://hoshinosoftware.com/doremiteacher/en/): Hear a note, name it. Ear training on your wrist.
+- [Morse Teacher: Learn CW](https://hoshinosoftware.com/morseteacher/en/): Learn Morse code for A to Z, both directions.
+- [Plaka Watch Special](https://hoshinosoftware.com/plaka/en/): Learn the plate codes of Türkiye's 81 provinces.
+
+## Computer
+
+- [Photo Triager](https://hoshinosoftware.com/phototriager/en/): Review, sort, and clean up photo folders.

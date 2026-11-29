@@ -19,3 +19,10 @@ Each app lives at `docs/<app>/`, with one folder per language (`en/`, `tr/`, `ja
   Photo Triager still use the meta refresh.
 - **App Store links point at a language folder** (`/plaka/en/#legal`), never at the redirect,
   so a listing never lands in the wrong language when a default changes.
+
+## Agent / search metadata
+
+After adding or editing an app page, run `python3 tools/agentmeta.py docs`. It rewrites the
+`<!-- agent-meta -->` block in each page's `<head>` (description from the intro paragraph,
+canonical, hreflang, JSON-LD) and regenerates `sitemap.xml`, `robots.txt` and `llms.txt`.
+A new app only shows up once it's in the homepage catalog.
