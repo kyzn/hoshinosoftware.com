@@ -2,22 +2,25 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Photo Triager</title>
+<title>Photo Resizer</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- Photo Triager was renamed Photo Resizer in 1.5 (2026-12). Old links, including the ones
+     in the app and on the App Store, land here and are forwarded with their #section. -->
 <script>
-// Keep #support / #legal anchors; #support-ja style anchors pick the language.
+// Also keeps the old #support-ja style anchors, which pick the language.
 var match = window.location.hash.match(/^#(support|legal)-(en|ja)$/);
 window.location.replace(match
-  ? '/phototriager/' + match[2] + '/#' + match[1]
-  : '/phototriager/en/' + window.location.hash);
+  ? '/photoresizer/' + match[2] + '/#' + match[1]
+  : '/photoresizer/en/' + window.location.hash);
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=./en/"></noscript>
-<link rel="canonical" href="https://hoshinosoftware.com/phototriager/en/">
+<noscript><meta http-equiv="refresh" content="0; url=/photoresizer/en/"></noscript>
+<link rel="canonical" href="https://hoshinosoftware.com/photoresizer/en/">
 <link rel="stylesheet" href="../style.css?v=20260909">
 </head>
 <body>
 <main>
-<p><a href="./en/">Photo Triager English</a> · <a href="./ja/">フォト整理 日本語</a></p>
+<p>Photo Triager is now Photo Resizer: <a href="/photoresizer/en/">Photo Resizer</a></p>
 </main>
 </body>
 </html>

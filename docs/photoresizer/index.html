@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Photo Resizer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Keep #support / #legal anchors; #support-ja style anchors pick the language.
+var match = window.location.hash.match(/^#(support|legal)-(en|ja)$/);
+window.location.replace(match
+  ? '/photoresizer/' + match[2] + '/#' + match[1]
+  : '/photoresizer/en/' + window.location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=./en/"></noscript>
+<link rel="canonical" href="https://hoshinosoftware.com/photoresizer/en/">
+<link rel="stylesheet" href="../style.css?v=20260909">
+</head>
+<body>
+<main>
+<p><a href="./en/">Photo Resizer English</a> · <a href="./ja/">フォト整理 日本語</a></p>
+</main>
+</body>
+</html>

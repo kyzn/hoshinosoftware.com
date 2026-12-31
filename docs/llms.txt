@@ -23,4 +23,4 @@ Each app has a page per language at /<app>/<lang>/ with features, support and le
 
 ## Computer
 
-- [Photo Triager](https://hoshinosoftware.com/phototriager/en/): Review, sort, and clean up photo folders.
+- [Photo Resizer](https://hoshinosoftware.com/photoresizer/en/): Resize photos in bulk and clean up photo folders.

@@ -15,8 +15,12 @@ Each app lives at `docs/<app>/`, with one folder per language (`en/`, `tr/`, `ja
   Turkish-first apps (Müşahit Sayacı, Plaka) always open `tr/`; the rest open `en/`, except Fold
   Angle, which follows the browser language. English is one tap away in the strip.
 - **Keep `#section` links working:** redirect with a script that forwards the hash
-  (`#support`, `#legal`, …), not `<meta http-equiv="refresh">`, which drops it. Bubble Level and
-  Photo Triager still use the meta refresh.
+  (`#support`, `#legal`, …), not `<meta http-equiv="refresh">`, which drops it. Bubble Level
+  still uses the meta refresh.
+- **Renamed apps keep their old folder** as forwarding pages (script that keeps the hash,
+  `noindex`, canonical to the new page), because the old URLs live on in shipped app binaries
+  and App Store listings. Not in the homepage catalog, so agentmeta and the sitemap skip them.
+  `phototriager/` → `photoresizer/` (2026-12-31).
 - **App Store links point at a language folder** (`/plaka/en/#legal`), never at the redirect,
   so a listing never lands in the wrong language when a default changes.
 
