@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 // Keep #support / #legal anchors; #support-ja style anchors pick the language.
-var match = window.location.hash.match(/^#(support|legal)-(en|ja)$/);
+var match = window.location.hash.match(/^#(support|legal)-(en|ja|fr|it|es|pt|de|tr|ko|zh-hans|zh-hant|ar)$/);
 window.location.replace(match
   ? '/photoresizer/' + match[2] + '/#' + match[1]
   : '/photoresizer/en/' + window.location.hash);
